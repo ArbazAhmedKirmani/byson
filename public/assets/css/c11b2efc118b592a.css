@@ -1,0 +1,803 @@
+.map-wrapper {
+    min-width: 100%;
+    margin: 0;
+    padding-top: 100px
+}
+
+#svgMap {
+    margin: 0 auto;
+    position: relative;
+    height: 0;
+    width: 100%;
+    padding-top: 51%;
+    transition: fill .3s
+}
+
+#svgMap svg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%
+}
+
+.map-legends {
+    position: absolute;
+    top: 70%;
+    right: 0
+}
+
+.legends-item,
+.legends-ul {
+    list-style: none;
+    margin: 0;
+    padding: 0
+}
+
+.legends-item {
+    font-size: 14px;
+    color: #666;
+    line-height: 20px;
+    position: relative;
+    padding-left: 20px
+}
+
+.legends-item:before {
+    content: "";
+    width: 15px;
+    height: 15px;
+    background: #ccc;
+    position: absolute;
+    top: 3px;
+    left: 0
+}
+
+.defaultColor,
+.defaultColor a {
+    transition: fill .2s;
+    fill: #003d7b;
+    stroke: #fff;
+    stroke-width: .5;
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    opacity: 1;
+    stroke-opacity: 1;
+    stroke-linejoin: round;
+    fill-opacity: 1
+}
+
+.defaultColor text {
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    text-anchor: middle;
+    font-style: normal;
+    font-variant: normal;
+    font-stretch: normal;
+    font-size: 12px;
+    line-height: normal;
+    font-family: Arial;
+    fill: #fff
+}
+
+.defaultColor:hover path,
+.defaultColor:hover rect {
+    fill: #367cb3;
+    transition: fill .2s
+}
+
+#US-AL,
+#US-AL a {
+    fill: #003d7b
+}
+
+#US-AL:hover path,
+#US-AL:hover rect {
+    fill: rgba(0, 61, 147, .6);
+    cursor: url(/assets/images/client/cursor.png), auto
+}
+
+#US-AK,
+#US-AK a {
+    fill: #003d7b
+}
+
+#US-AK:hover path,
+#US-AK:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-AZ,
+#US-AZ a {
+    fill: #003d7b
+}
+
+#US-AZ:hover path,
+#US-AZ:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-AR,
+#US-AR a {
+    fill: #003d7b
+}
+
+#US-AR:hover path,
+#US-AR:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-CA,
+#US-CA a {
+    fill: #003d7b
+}
+
+#US-CA:hover path,
+#US-CA:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-CO,
+#US-CO a {
+    fill: #003d7b
+}
+
+#US-CO:hover path,
+#US-CO:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-CT,
+#US-CT a {
+    fill: #003d7b
+}
+
+#US-CT:hover path,
+#US-CT:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-DE,
+#US-DE a {
+    fill: #003d7b
+}
+
+#US-DE:hover path,
+#US-DE:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-DC,
+#US-DC a {
+    fill: #003d7b
+}
+
+#US-DC:hover path,
+#US-DC:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-FL,
+#US-FL a {
+    fill: #003d7b
+}
+
+#US-FL:hover path,
+#US-FL:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-GA,
+#US-GA a {
+    fill: #003d7b
+}
+
+#US-GA:hover path,
+#US-GA:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-HI,
+#US-HI a {
+    fill: #003d7b
+}
+
+#US-HI:hover path,
+#US-HI:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-ID,
+#US-ID a {
+    fill: #003d7b
+}
+
+#US-ID:hover path,
+#US-ID:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-IL,
+#US-IL a {
+    fill: #003d7b
+}
+
+#US-IL:hover path,
+#US-IL:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-IN,
+#US-IN a {
+    fill: #003d7b
+}
+
+#US-IN:hover path,
+#US-IN:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-IA,
+#US-IA a {
+    fill: #003d7b
+}
+
+#US-IA:hover path,
+#US-IA:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-KS,
+#US-KS a {
+    fill: #003d7b
+}
+
+#US-KS:hover path,
+#US-KS:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-KY,
+#US-KY a {
+    fill: #003d7b
+}
+
+#US-KY:hover path,
+#US-KY:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-LA,
+#US-LA a {
+    fill: #003d7b
+}
+
+#US-LA:hover path,
+#US-LA:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-ME,
+#US-ME a {
+    fill: #003d7b
+}
+
+#US-ME:hover path,
+#US-ME:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-MD,
+#US-MD a {
+    fill: #003d7b
+}
+
+#US-MD:hover path,
+#US-MD:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-MA,
+#US-MA a {
+    fill: #003d7b
+}
+
+#US-MA:hover path,
+#US-MA:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-MI,
+#US-MI a {
+    fill: #003d7b
+}
+
+#US-MI:hover path,
+#US-MI:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-MN,
+#US-MN a {
+    fill: #003d7b
+}
+
+#US-MN:hover path,
+#US-MN:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-MS,
+#US-MS a {
+    fill: #003d7b
+}
+
+#US-MS:hover path,
+#US-MS:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-MO,
+#US-MO a {
+    fill: #003d7b
+}
+
+#US-MO:hover path,
+#US-MO:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-MT,
+#US-MT a {
+    fill: #003d7b
+}
+
+#US-MT:hover path,
+#US-MT:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-NE,
+#US-NE a {
+    fill: #003d7b
+}
+
+#US-NE:hover path,
+#US-NE:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-NV,
+#US-NV a {
+    fill: #003d7b
+}
+
+#US-NV:hover path,
+#US-NV:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-NH,
+#US-NH a {
+    fill: #003d7b
+}
+
+#US-NH:hover path,
+#US-NH:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-NJ,
+#US-NJ a {
+    fill: #003d7b
+}
+
+#US-NJ:hover path,
+#US-NJ:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-NM,
+#US-NM a {
+    fill: #003d7b
+}
+
+#US-NM:hover path,
+#US-NM:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-NY,
+#US-NY a {
+    fill: #003d7b
+}
+
+#US-NY:hover path,
+#US-NY:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-NC,
+#US-NC a {
+    fill: #003d7b
+}
+
+#US-NC:hover path,
+#US-NC:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-ND,
+#US-ND a {
+    fill: #003d7b
+}
+
+#US-ND:hover path,
+#US-ND:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-OH,
+#US-OH a {
+    fill: #003d7b
+}
+
+#US-OH:hover path,
+#US-OH:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-OK,
+#US-OK a {
+    fill: #003d7b
+}
+
+#US-OK:hover path,
+#US-OK:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-OR,
+#US-OR a {
+    fill: #003d7b
+}
+
+#US-OR:hover path,
+#US-OR:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-PA,
+#US-PA a {
+    fill: #003d7b
+}
+
+#US-PA:hover path,
+#US-PA:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-RI,
+#US-RI a {
+    fill: #003d7b
+}
+
+#US-RI:hover path,
+#US-RI:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-SC,
+#US-SC a {
+    fill: #003d7b
+}
+
+#US-SC:hover path,
+#US-SC:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-SD,
+#US-SD a {
+    fill: #003d7b
+}
+
+#US-SD:hover path,
+#US-SD:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-TN,
+#US-TN a {
+    fill: #003d7b
+}
+
+#US-TN:hover path,
+#US-TN:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-TX,
+#US-TX a {
+    fill: #003d7b
+}
+
+#US-TX:hover path,
+#US-TX:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-UT,
+#US-UT a {
+    fill: #003d7b
+}
+
+#US-UT:hover path,
+#US-UT:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-VT,
+#US-VT a {
+    fill: #003d7b
+}
+
+#US-VT:hover path,
+#US-VT:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-VA,
+#US-VA a {
+    fill: #003d7b
+}
+
+#US-VA:hover path,
+#US-VA:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-WA,
+#US-WA a {
+    fill: #003d7b
+}
+
+#US-WA:hover path,
+#US-WA:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-WV,
+#US-WV a {
+    fill: #003d7b
+}
+
+#US-WV:hover path,
+#US-WV:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-WI,
+#US-WI a {
+    fill: #003d7b
+}
+
+#US-WI:hover path,
+#US-WI:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+#US-WY,
+#US-WY a {
+    fill: #003d7b
+}
+
+#US-WY:hover path,
+#US-WY:hover rect {
+    fill: rgba(0, 61, 147, .6)
+}
+
+@media screen and (max-width:1100px) {
+    .map-legends {
+        position: relative;
+        padding-top: 5px
+    }
+
+    .legends-item {
+        font-size: 12px
+    }
+
+    .legends-item:before {
+        width: 12px;
+        height: 12px;
+        top: 4px;
+        left: 0
+    }
+}
+
+@media screen and (max-width:600px) {
+    text tspan {
+        font-size: 16px
+    }
+
+    .map-wrapper {
+        padding-top: 50px
+    }
+}
+
+@media screen and (max-width:765px) {
+    #svgMap svg {
+        padding-left: 60px
+    }
+}
+
+@media screen and (max-width:475px) {
+    #svgMap svg {
+        padding-left: 30px
+    }
+}
+
+@-webkit-keyframes animatetop {
+    0% {
+        top: -300px;
+        opacity: 0
+    }
+
+    to {
+        top: 0;
+        opacity: 1
+    }
+}
+
+@keyframes animatetop {
+    0% {
+        top: -300px;
+        opacity: 0
+    }
+
+    to {
+        top: 0;
+        opacity: 1
+    }
+}
+
+@-webkit-keyframes zoomIn {
+    0% {
+        opacity: 0;
+        -webkit-transform: scale3d(.3, .3, .3);
+        transform: scale3d(.3, .3, .3)
+    }
+
+    50% {
+        opacity: 1
+    }
+}
+
+@keyframes zoomIn {
+    0% {
+        opacity: 0;
+        -webkit-transform: scale3d(.3, .3, .3);
+        transform: scale3d(.3, .3, .3)
+    }
+
+    50% {
+        opacity: 1
+    }
+}
+
+.area {
+    background: #4e54c8;
+    background: -webkit-linear-gradient(270deg, #8f94fb, #4e54c8);
+    height: 100vh;
+    position: relative;
+    z-index: -1
+}
+
+.area,
+.circles {
+    width: 100%;
+    top: 0
+}
+
+.circles {
+    position: absolute;
+    left: 0;
+    height: 100%;
+    overflow: hidden
+}
+
+.circles li {
+    position: absolute;
+    display: block;
+    list-style: none;
+    width: 20px;
+    height: 20px;
+    background: rgba(0, 61, 147, .7);
+    animation: animate 25s linear infinite;
+    bottom: -150px
+}
+
+.circles li:first-child {
+    left: 25%;
+    width: 80px;
+    height: 80px;
+    animation-delay: 0s
+}
+
+.circles li:nth-child(2) {
+    left: 10%;
+    width: 20px;
+    height: 20px;
+    animation-delay: 2s;
+    animation-duration: 12s
+}
+
+.circles li:nth-child(3) {
+    left: 70%;
+    width: 20px;
+    height: 20px;
+    animation-delay: 4s
+}
+
+.circles li:nth-child(4) {
+    left: 40%;
+    width: 60px;
+    height: 60px;
+    animation-delay: 0s;
+    animation-duration: 18s
+}
+
+.circles li:nth-child(5) {
+    left: 65%;
+    width: 20px;
+    height: 20px;
+    animation-delay: 0s
+}
+
+.circles li:nth-child(6) {
+    left: 75%;
+    width: 110px;
+    height: 110px;
+    animation-delay: 3s
+}
+
+.circles li:nth-child(7) {
+    left: 35%;
+    width: 150px;
+    height: 150px;
+    animation-delay: 7s
+}
+
+.circles li:nth-child(8) {
+    left: 50%;
+    width: 25px;
+    height: 25px;
+    animation-delay: 15s;
+    animation-duration: 45s
+}
+
+.circles li:nth-child(9) {
+    left: 20%;
+    width: 15px;
+    height: 15px;
+    animation-delay: 2s;
+    animation-duration: 35s
+}
+
+.circles li:nth-child(10) {
+    left: 85%;
+    width: 150px;
+    height: 150px;
+    animation-delay: 0s;
+    animation-duration: 11s
+}
+
+@keyframes animate {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+        border-radius: 0
+    }
+
+    to {
+        transform: translateY(-1000px) rotate(2turn);
+        opacity: 0;
+        border-radius: 50%
+    }
+}
